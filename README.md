@@ -7,12 +7,8 @@ Além disso, o sistema organiza todas as movimentações financeiras da barbeari
 
 ## Alunos integrantes da equipe
 
-* Albert Luis Pereira de Jesus
 * Arthur Modesto Couto
 * Bernardo Carvalho Denucci Mercado
-* Gabriel Figueiredo Cayres Burdignon
-* Matheus Santos Ribeiro
-* Vinicius Augusto Ribeiro Mazzoli
 
 ## Professores responsáveis
 
